@@ -3,16 +3,12 @@
         "dockerfile": "Dockerfile",
         "context": ".."
     },
-    "remoteUser": "user",
-    "mounts": [{
-        "source": "${localEnv:HOME}/.ssh",
-        "target": "/home/user/.ssh",
-        "type": "bind"
-    }],
-    
+    "remoteUser": "ubuntu",    
     "customizations": {
         "vscode": {
-            "extensions": [],
+            "extensions": [
+                "rust-lang.rust-analyzer"
+            ],
             "settings": {
                 "terminal.integrated.defaultProfile.linux": "bash"
             }
